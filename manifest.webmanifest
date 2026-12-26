@@ -1,0 +1,1 @@
+{"name":"Iron Atlas: World Command","short_name":"Iron Atlas","display":"standalone","scope":"./","start_url":"./play.html","orientation":"landscape","background_color":"#080f17","theme_color":"#080f17","icons":[{"src":"icon192.png","sizes":"192x192","type":"image/png"},{"src":"play.icon.png","sizes":"512x512","type":"image/png"}]}
