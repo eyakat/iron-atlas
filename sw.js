@@ -1,4 +1,4 @@
-const CACHE='iron-atlas-independent-v12';
+const CACHE='iron-atlas-independent-v13';
 const shell=['./','./index.html','./play.html','./manifest.webmanifest','./play.icon.png','./icon192.png','./style.css','./app.js','./play.js','./fflate.js','./play.audio.worklet.js','./play.audio.position.worklet.js'];
 self.addEventListener('install',e=>e.waitUntil((async()=>{const cache=await caches.open(CACHE);for(const file of shell){try{const req=new Request(new URL(file,self.registration.scope),{cache:'reload'});const res=await fetch(req);if(res.ok&&!res.redirected)await cache.put(req,res)}catch{}}await self.skipWaiting()})()));
 self.addEventListener('activate',e=>e.waitUntil((async()=>{for(const key of await caches.keys())if(key.startsWith('iron-atlas-independent-')&&key!==CACHE)await caches.delete(key);await self.clients.claim()})()));
