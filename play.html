@@ -28,7 +28,7 @@ window.fetch=async (input,options)=>{
   return new Response(bytes,{headers:{'Content-Type':'application/wasm','Content-Length':'39514754'}});
  }
  if(url.origin===location.origin && url.pathname.endsWith('/play.pck')){
-   const blob=await getParts('pck-v11',url,options);
+   const blob=await getParts('pck-v12',url,options);
    return new Response(blob,{headers:{'Content-Type':'application/octet-stream','Content-Length':String(blob.size)}});
  }
  return baseFetch(input,options)
@@ -167,7 +167,7 @@ window.IronAtlasInput={
 
 		<script src="play.js"></script>
 		<script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"play","experimentalVK":true,"fileSizes":{"play.pck":9772424,"play.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"play","experimentalVK":true,"fileSizes":{"play.pck":9779240,"play.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 const GODOT_THREADS_ENABLED = false;
 const engine = new Engine(GODOT_CONFIG);
 
